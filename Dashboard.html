@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | To-Do App</title>
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+  <header>
+    <img src="logo.png" class="dash-logo" alt="Logo">
+    <h2>My To-Do Dashboard</h2>
+    <button id="hamburger" onclick="toggleMenu()">☰</button>
+    <div id="datetime"></div>
+    <div id="menu" class="menu hidden">
+      <button onclick="openTrash()">🗑 Trash</button>
+      <button onclick="logout()">🚪 Logout</button>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="todo-box">
+      <div class="add-section">
+        <input id="taskInput" type="text" placeholder="Add new task...">
+        <button id="addBtn" onclick="addTask()">Add</button>
+      </div>
+      <ul id="taskList"></ul>
+    </div>
+  </main>
+
+  <!-- Trash Modal -->
+  <div id="trashModal" class="modal hidden">
+    <div class="modal-content">
+      <h3>Trash Bin</h3>
+      <ul id="trashList"></ul>
+      <button onclick="recoverAll()">♻ Recover All</button>
+      <button onclick="clearTrash()">🧹 Clear All</button>
+      <button onclick="closeTrash()">Close</button>
+    </div>
+  </div>
+
+  <script src="Script.js"></script>
+</body>
+</html>
